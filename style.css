@@ -1,0 +1,140 @@
+body{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin: 0;
+  padding: 0;
+  background-color: lightgray;
+}
+header{
+  background-color: black;
+  border-radius: 5px;
+  color: white;
+  padding:5px;
+  position: sticky;
+  top:0;
+  
+}
+.boy{
+  text-align: center;
+  color: rgb(208, 14, 230);
+  font-size: 30px;
+}
+.boy:hover{
+  background-color: whitesmoke;
+  border-radius: 5px solid rgb(219, 22, 22);
+  cursor: pointer;
+  color: chartreuse;
+}
+.container{
+  background-color: rgb(158, 150, 150);
+  border-radius: 5px;
+  padding: 20px;
+  font-size: x-large;
+  
+}
+.box ul{
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  
+
+
+}
+.box a{
+  text-decoration: none;
+  color: white;
+   transition: color 0.3s ease, border-bottom 0.3s ease;
+
+}
+.box a:hover{
+  background-color: green;
+  color: greenyellow;
+  border-radius: 5px;  
+}
+.over{
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  padding: 20px;
+}
+
+.one{
+  width: 24%;
+  margin: 5px;
+  border: 2px solid black;
+  border-radius: 5px;
+  height: 500px;
+  background-color :rgb(93, 86, 86) ;
+  color: whitesmoke;
+  overflow-x: scroll;
+  font-size: larger;
+}
+  .one:hover{
+  transform: scale(1.05);
+  
+}
+
+.two{
+  width: 24%;
+  margin: 5px;
+  border: 2px solid black;
+  border-radius: 5px;
+  height: 500px;
+  background-color :rgb(93, 86, 86) ;
+  color: whitesmoke;
+  overflow-x: scroll ;
+  font-size: larger;
+    
+}
+.two:hover{
+  transform: scale(1.05);
+  
+}
+.three{
+  width: 24%;
+  margin: 5px;
+  border: 2px solid black;
+  border-radius: 5px;
+  height: 500px;
+  background-color :rgb(93, 86, 86) ;
+  color: whitesmoke;
+  overflow-x: scroll;
+    
+}
+.three:hover{
+  transform: scale(1.05);
+  
+}
+.four{
+  width: 24%;
+  margin: 5px;
+  border: 2px solid black;
+  border-radius: 5px;
+  height: 500px;
+  background-color :rgb(93, 86, 86) ;
+  color: whitesmoke;
+  overflow-x: scroll;
+  font-size: larger;
+}
+.four:hover{
+  transform: scale(1.05);
+  
+  
+}
+h1{
+  text-align: center;
+}
+footer{
+  text-align: center;
+  border: 2px solid black;
+  border-radius: 5px;
+  background-color: black;
+  font-size: 24px;
+  color: white;
+  padding: 15px;
+
+}
+
+
+
+
